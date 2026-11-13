@@ -240,7 +240,7 @@ def index(state: State) -> Page:
         state,
         [
             Header("Chemistry Reaction Calculator"),
-            Text("Calculate the limiting reactant, theoretical yield, percent yeild and heat of reaction."),
+            Text("Calculate the limiting reactant, theoretical yield, percent yield and heat of reaction."),
             Button("Start", reaction_page)
         ]
     )
@@ -262,7 +262,7 @@ def reaction_page(state: State) -> Page:
             Header("Enter Your Reaction"),
             Text(
                 "Enter your chemical equation:"
-                "Seperate compunds using + and use -> for the arrow. Put a space bewtween the coefficent and the compound"),
+                "Seperate compounds using + and use -> for the arrow. Put a space bewtween the coefficent and the compound"),
             TextBox("reaction", state.equation),
             Button("Continue", reactants_page)
         ]
